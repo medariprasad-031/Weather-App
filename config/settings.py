@@ -83,16 +83,18 @@ WSGI_APPLICATION = 'config.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
 
+
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'weather_db',
-        'USER' : 'root',
-        'PASSWORD' : os.getenv('DB_PASSWORD'),
-        'HOST' : 'localhost',
-        'PORT' : '3306',
+        'NAME': os.getenv('MYSQLDATABASE', 'weather_db'),
+        'USER': os.getenv('MYSQLUSER', 'root'),
+        'PASSWORD': os.getenv('MYSQLPASSWORD') or os.getenv('DB_PASSWORD'),
+        'HOST': os.getenv('MYSQLHOST', 'localhost'),
+        'PORT': os.getenv('MYSQLPORT', '3306'),
     }
 }
+
 
 
 # Password validation
