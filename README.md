@@ -5,6 +5,12 @@ A Weather Application built using Django REST Framework, MySQL, HTML, CSS, and J
 This application allows users to search for weather information by city name and view current weather conditions through a simple and modern user interface.
 
 
+## Application Screenshot
+
+![Weather App Screenshot](screenshots/weather1-app.png)
+![Weather App Screenshot](screenshots/weather2-app.png)
+
+
 ## Features
 
 - Search weather by city name.
