@@ -65,7 +65,7 @@ function displayRecentCities(){
     windSpeed.textContent = "";
     description.textContent = "";
 
-    fetch(`http://127.0.0.1:8000/api/weather/current/?city=${encodeURIComponent(city.trim())}`)
+    fetch(`https://weather-app-production-05cda319.up.railway.app/api/weather/current/?city=${encodeURIComponent(city.trim())}`)
         .then(response => {
             if(!response.ok) {
                 throw new Error("City not Found!");
